@@ -41,7 +41,7 @@ Presented my poster *A self-supervised approach for quantitative parameter estim
 
 ---
 
-### [Presentation at EUSIPCO 2025](#)
+### Presentation at EUSIPCO 2025
 
 <p class="talk-date">  September 2025</p>
 <p class="talk-venue">Presentation in "Learning Methods for Inverse Problems and Computational Imaging" session, EUSIPCO 2025, Palermo, IT</p>
