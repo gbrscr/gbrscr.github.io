@@ -1,36 +1,49 @@
 ## Selected Talks and Posters
 
+<style>
+  .talk-date  { color: #bdc1c4; font-size: 0.85em; margin: 0 0 0.3em; }
+  .talk-venue { font-size: 0.85em; margin: 0 0 1em; }
+</style>
 
+### Research Seminar at Lancaster University
 
-- **Research Seminar hosted by the MARS (Mathematics for AI in Real-world Systems) group, School Of Mathematical Sciences,
-Lancaster University  
-Lancaster, United Kingdom**  
-Talk title: *A Self-supervised Approach for Quantitative Lifetime Estimation in Fluorescence Microscopy for Semiconductor and Photovoltaic Materials*,
-October 2026
+<p class="talk-date">  October 2026</p>
+<p class="talk-venue">Seminar, [MARS](https://www.lancaster.ac.uk/mathematics-for-ai-in-real-world-systems/) (Mathematics for AI in Real-world Systems) group, School of Mathematical Sciences, Lancaster University, Lancaster, UK</p>
 
+Presented my work *A Self-supervised Approach for Quantitative Lifetime Estimation in Fluorescence Microscopy for Semiconductor and Photovoltaic Materials*. 
 
-- **MIVA (Mathematics for Imaging, Vision and their Applications) Workshop 2026,  
-  Naples, Italy**  
-Talk title: *A Self-supervised Approach for Quantitative Lifetime Estimation in Fluorescence Microscopy for Semiconductor and Photovoltaic Materials*,  
-September 2026
+---
 
+### Presentation at MIVA Workshop 2026
 
-- **5th IMA Conference on Inverse Problems from Theory to Application,  
-  London, UK**  
-Talk title: *A Self-Supervised Approach for Quantitative Lifetime Estimation in Fluorescence Microscopy*,  
-September 2026
+<p class="talk-date"> September 2026</p>
+<p class="talk-venue">Presentation at [MIVA (Mathematics for Imaging, Vision and their Applications) Workshop 2026](https://sites.google.com/icar.cnr.it/mivaworkshop2026/home), Naples, Italy IT</p>
 
+Presented my work *A Self-supervised Approach for Quantitative Lifetime Estimation in Fluorescence Microscopy for Semiconductor and Photovoltaic Materials*.
 
-- **ICMS workshop on "Imaging inverse problems and generating models: sparsity and robustness versus expressivity"  
-  Edinburgh, UK**  
-Poster title: *A self-supervised approach for quantitative parameter estimation in fluorescence microscopy for stable design
-of photovoltaic materials*,  
-May 2026
+---
 
+### Presentation at the 5th IMA Conference on Inverse Problems from Theory to Application
 
-- **"Learning Methods for Inverse Problems and Computational Imaging" session at EUSIPCO 2025,  
-  Palermo, Italy**  
-Talk Title: *Noise2Noise Image Reconstruction of Lifetime Maps in Halide Perovskite Thin Films*,  
-September 2025
+<p class="talk-date">  September 2026</p>
+<p class="talk-venue">Presentation at 5th IMA Conference on Inverse Problems from Theory to Application, London, UK</p>
 
+Presented my work *A Self-Supervised Approach for Quantitative Lifetime Estimation in Fluorescence Microscopy*.
 
+---
+
+### Poster at ICMS Workshop
+
+<p class="talk-date">  May 2026</p>
+<p class="talk-venue">Poster at ICMS Workshop on "Imaging inverse problems and generating models: sparsity and robustness versus expressivity", Edinburgh, UK</p>
+
+Presented my poster *A self-supervised approach for quantitative parameter estimation in fluorescence microscopy for stable design of photovoltaic materials*.
+
+---
+
+### [Presentation at EUSIPCO 2025](#)
+
+<p class="talk-date">  September 2025</p>
+<p class="talk-venue">Presentation in "Learning Methods for Inverse Problems and Computational Imaging" session, EUSIPCO 2025, Palermo, IT</p>
+
+Presented my work *Noise2Noise Image Reconstruction of Lifetime Maps in Halide Perovskite Thin Films* at EUSIPCO 2025
